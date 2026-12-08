@@ -19,7 +19,8 @@ I work across the full stack of AI for healthcare — from model development and
 
 | Years | Company | Role |
 |-------|---------|------|
-| 2024 — Present | [deepeye Medical GmbH](https://www.deepeye-medical.com/) | Data Scientist (Medical Imaging) |
+| 2026 — Present | [Neko Health](https://www.deepeye-medical.com/) | Data Science Lead |
+| 2024 — 2026 | [deepeye Medical GmbH](https://www.deepeye-medical.com/) | Data Scientist (Medical Imaging) |
 | 2024 — 2024 | [Pixyl](https://pixyl.ai/) | Medical Imaging Data Scientist |
 | 2023 — 2023 | [Carl Zeiss Meditec](https://www.zeiss.com/) | AI/ML Researcher |
 | 2019 — 2022 | [Maastricht University](https://precisionmedicinemaastricht.eu/about/), [Liege University](https://www.gigaivi.uliege.be/cms/c_4221332/en/giga-in-vivo-imaging) | AI Researcher/Engineer |
